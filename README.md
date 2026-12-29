@@ -1,4 +1,5 @@
 # Small Town Big Secrets
+![Small Town Big Secrets](promo.png)
 
 **Antomatron Games | v1.05 Beta | Windows PC**
 
